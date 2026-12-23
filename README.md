@@ -1,34 +1,26 @@
-# Hi there, I'm Mahmoud Elboghdady 
+# Mahmoud Elboghdady
 
-**Data Scientist**
+**Data Scientist** in Canada, working with machine learning, Python, SQL and Databricks.
 
-I am a data professional specializing in transforming complex, messy datasets into actionable organizational intelligence. With experience architecting data warehouses, engineering automated ETL pipelines, and designing interactive BI dashboards, I focus on enabling data-driven decision-making through descriptive and prescriptive analytics. 
+**Best Paper Award, IEEE MobiWac 2026.** I co-authored [Scalable Multi-Floor Wi-Fi Localization via Active and Transfer Learning](https://mswimconf.com/2026/proceedings/mobiwac/0097_1189078.pdf) with the Centre for Applied AI at Sheridan College. The method locates people indoors from Wi-Fi signals and needs a third fewer survey points.
 
-###  What I'm Up To
+## Projects
 
-**Currently Building:** A **Law Enforcement Resource Optimization Pipeline** analyzing multi-year municipal crime datasets using Python, Azure SQL Server, and Power BI to recommend optimal patrol allocations.
-**Currently Learning:** Advanced predictive modeling and machine learning workflows via the **IBM Data Science Professional Certificate**.
-**Open to Collaborating on:** End-to-end data analytics, data warehousing, and business intelligence reporting projects.
+**[Credit default risk model](https://github.com/MahmoudBoghdadi/credit-default-risk-model)**
+Ranks 307,511 loan applications by default risk. The tuned gradient boosting model reaches 0.771 AUROC on held-out data, and SHAP explains each score.
+`Python` `scikit-learn` `SHAP`
 
-### Technical Arsenal
+**[Fraud analytics lakehouse](https://github.com/MahmoudBoghdadi/databricks-fraud-lakehouse)**
+Turns 13.3 million raw card transactions into fraud tables ready for analysis, with a second pipeline for daily stock data.
+`Databricks` `PySpark` `Delta Lake`
 
-* **Languages:** Python (Pandas, NumPy, Scikit-Learn), SQL (MySQL, SQL Server, PostgreSQL), DAX
-* **Data Engineering:** ETL Pipeline Automation, Data Warehousing (Star Schema), Database Management
-* **BI & Visualization:** Power BI, Tableau, Databricks, Matplotlib
-* **Cloud & Tools:** Azure, AWS, Git/GitHub, Linux
+## Skills
 
-###  Featured Projects
+- **Machine learning:** scikit-learn, PyTorch, TensorFlow, SHAP
+- **Data:** SQL, pandas, PySpark, Databricks, PostgreSQL, SQL Server
+- **Reporting:** Power BI, Matplotlib
+- **Certified in:** Databricks Data Engineering and Generative AI
 
-* **Law Enforcement Analytics Pipeline:** Engineered a Python-to-SQL ETL pipeline to process millions of crime records, building a dimensional data model and spatial analytics to map severity hotspots.
-* **Automobile Price Prediction:** Built a machine learning regression model (Python/Scikit-learn) achieving 80% prediction accuracy on 10,000+ vehicle records using feature engineering and ensemble methods.
-* **Cost of Living Global Dashboard:** Developed an advanced Power BI dashboard with complex DAX calculations to analyze living costs across 50+ countries and 5,000+ cities.
+## Contact
 
-### Let's Connect
-
-* **Email:** [mahmoud.elboghdady@gmail.com](mailto:mahmoud.elboghdady@gmail.com)
-* **LinkedIn:** [Connect with me on LinkedIn](https://www.linkedin.com/in/mahmoud-elboghdady-07071169/)
-
-<!---
-MahmoudBoghdadi/MahmoudBoghdadi is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+[LinkedIn](https://www.linkedin.com/in/mahmoudelboghdady) · [mahmoud.elboghdady@gmail.com](mailto:mahmoud.elboghdady@gmail.com)
