@@ -2,7 +2,7 @@
 
 **Data Scientist** in Canada, working with machine learning, Python, SQL and Databricks.
 
-**Best Paper Award, IEEE MobiWac 2026.** I co-authored [Scalable Multi-Floor Wi-Fi Localization via Active and Transfer Learning](https://mswimconf.com/2026/proceedings/mobiwac/0097_1189078.pdf) with the Centre for Applied AI at Sheridan College. The method locates people indoors from Wi-Fi signals and needs a third fewer survey points.
+**Best Paper Award, IEEE MobiWac 2026.** I co-authored [Scalable Multi-Floor Wi-Fi Localization via Active and Transfer Learning](https://www.linkedin.com/posts/mahmoudelboghdady_the-certificate-finally-made-it-back-from-activity-7533203375203700736-73Av) with the Centre for Applied AI at Sheridan College. The method locates people indoors from Wi-Fi signals and needs a third fewer survey points.
 
 ## Projects
 
